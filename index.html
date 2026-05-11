@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A polished two-player Tic-Tac-Toe game built with vanilla JavaScript."
+    />
+    <title>Tic-Tac-Toe</title>
+  </head>
+  <body>
+    <main class="app">
+      <section class="game-shell" aria-labelledby="game-title">
+        <div class="game-copy">
+          <p class="eyebrow">Two-player classic</p>
+          <h1 id="game-title">Tic-Tac-Toe</h1>
+          <p id="status" class="status" aria-live="polite">Player X starts</p>
+        </div>
+
+        <div class="scoreboard" aria-label="Scoreboard">
+          <div>
+            <span class="score-label">X</span>
+            <strong id="score-x">0</strong>
+          </div>
+          <div>
+            <span class="score-label">Draws</span>
+            <strong id="score-draws">0</strong>
+          </div>
+          <div>
+            <span class="score-label">O</span>
+            <strong id="score-o">0</strong>
+          </div>
+        </div>
+
+        <div id="board" class="board" role="grid" aria-label="Tic-Tac-Toe board"></div>
+
+        <div class="actions">
+          <button id="new-round" type="button">New round</button>
+          <button id="reset-score" type="button" class="secondary">Reset score</button>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
