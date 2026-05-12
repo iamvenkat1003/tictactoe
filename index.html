@@ -18,6 +18,24 @@
           <p id="status" class="status" aria-live="polite">Player X starts</p>
         </div>
 
+        <div class="controls" aria-label="Game settings">
+          <label>
+            <span>Mode</span>
+            <select id="game-mode">
+              <option value="human">Human vs Human</option>
+              <option value="ai">Human vs AI</option>
+            </select>
+          </label>
+          <label>
+            <span>AI</span>
+            <select id="ai-difficulty">
+              <option value="easy">Easy</option>
+              <option value="medium">Medium</option>
+              <option value="hard" selected>Hard</option>
+            </select>
+          </label>
+        </div>
+
         <div class="scoreboard" aria-label="Scoreboard">
           <div>
             <span class="score-label">X</span>

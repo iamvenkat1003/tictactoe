@@ -89,6 +89,50 @@ h1 {
   color: var(--o);
 }
 
+.controls {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.controls label {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+}
+
+.controls span {
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.controls select {
+  width: 100%;
+  min-height: 44px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #ffffff;
+  color: var(--ink);
+  cursor: pointer;
+  font: inherit;
+  font-weight: 750;
+  padding: 0 12px;
+}
+
+.controls select:disabled {
+  color: var(--muted);
+  cursor: not-allowed;
+  opacity: 0.62;
+}
+
+.controls select:focus-visible {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(38, 63, 143, 0.14);
+  outline: none;
+}
+
 .scoreboard {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -219,6 +263,10 @@ h1 {
   }
 
   .actions {
+    grid-template-columns: 1fr;
+  }
+
+  .controls {
     grid-template-columns: 1fr;
   }
 }
